@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.9.dtd">
+<suite name="Multi Browser Suite" parallel="tests" thread-count="3">
+
+    <test name="Chromium Test">
+        <parameter name="browserName" value="chromium"/>
+        <classes>
+            <class name="tests.MultiBrowserTest"/>
+        </classes>
+    </test>
+
+    <test name="Firefox Test">
+        <parameter name="browserName" value="firefox"/>
+        <classes>
+            <class name="tests.MultiBrowserTest"/>
+        </classes>
+    </test>
+
+    <test name="Webkit Test">
+        <parameter name="browserName" value="webkit"/>
+        <classes>
+            <class name="tests.MultiBrowserTest"/>
+        </classes>
+    </test>
+
+</suite>
